@@ -1,0 +1,40 @@
+# EDA Tool and Simulation files to ignore
+*.vcd
+*.wlf
+*.log
+*.jou
+*.str
+*.pb
+*.mti
+*.mpf
+
+# Xilinx Vivado / ISE specific
+.Xil/
+*.xpr
+*.hw/
+*.sim/
+*.cache/
+*.runs/
+*.ip_user_files/
+
+# Intel Quartus specific
+*.bak
+*.orig
+*.rpt
+*.summary
+*.pin
+*.qws
+*.jdi
+*.sof
+*.pof
+db/
+incremental_db/
+
+# Compiled objects / executables (Icarus Verilog, etc.)
+*.vvp
+*.out
+a.out
+
+# Quartus and ModelSim Folders
+.qsys_edit/
+simulation/
